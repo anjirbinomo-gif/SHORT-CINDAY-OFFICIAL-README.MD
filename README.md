@@ -43,10 +43,24 @@ REAKSI
   latar kertas kotak-kotak beraksen cipratan hitam-kuning, atau kecil
   di pojok kanan bawah.
 
+EFEK SUARA LUCU (dari folder sfx/)
+- Pasang sesuai momen: boing untuk lompatan, bonk untuk pukulan atau
+  tendangan, vine boom untuk kejutan, record scratch untuk jeda hook,
+  jangkrik untuk momen hening, ketawa setelah punchline.
+- Tambahkan bunyi pop setiap kartu komentar muncul.
+- Maksimal 1 efek tiap 3 detik. Volume di bawah suara narasi.
+
+MEME KOCAK (dari folder meme/)
+- Sisipkan 3-5 meme di punchline, durasi 0,5-1,5 detik.
+- Tampil dengan animasi pop atau zoom cepat, disertai efek suara.
+- Jangan menutupi subtitle atau momen utama video.
+- Jangan pakai meme atau efek lucu pada momen sedih atau cedera serius.
+
 PENUTUP (2-3 detik terakhir)
 - Footage digelapkan, logo besar di tengah.
 
 ATURAN
+- Ikuti bagian "Aturan kunci" di README.md. Jangan edit README.md.
 - Posisi dan waktu semua elemen diatur lewat config.yaml.
 - Jangan membuat komentar atau angka pengikut palsu.
 - Jika ada file opsional yang tidak tersedia, lewati elemennya.
