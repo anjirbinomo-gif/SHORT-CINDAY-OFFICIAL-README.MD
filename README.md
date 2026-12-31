@@ -1,7 +1,7 @@
 # SHORT-CINDAY-OFFICIAL-README.MD
 Buat script Python (FFmpeg + Pillow) yang mengedit file di folder input/
 menjadi output/final.mp4 dengan spesifikasi berikut.
-
+VIDEO (KANGGURU BOXING)
 FORMAT
 - 9:16, 720x1280, 25 fps, H.264 + AAC.
 - Durasi mengikuti voice.mp3. Jika tidak ada, ikuti video utama.
