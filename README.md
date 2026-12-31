@@ -59,8 +59,3 @@ MEME KOCAK (dari folder meme/)
 PENUTUP (2-3 detik terakhir)
 - Footage digelapkan, logo besar di tengah.
 
-ATURAN
-- Ikuti bagian "Aturan kunci" di README.md. Jangan edit README.md.
-- Posisi dan waktu semua elemen diatur lewat config.yaml.
-- Jangan membuat komentar atau angka pengikut palsu.
-- Jika ada file opsional yang tidak tersedia, lewati elemennya.
